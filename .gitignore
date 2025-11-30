@@ -1,0 +1,13 @@
+docs/
+build/
+.DS_Store
+*.o
+*.a
+server
+demo
+test_*
+*.dSYM
+compile_commands.json
+.vscode/
+__pycache__/
+*.pyc
